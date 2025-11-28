@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.busquedasecuencial.controller.SequentialSearchController">
+
+    <top>
+        <Label text="SEQUENTIAL SEARCH - JAVA FX"
+               BorderPane.alignment="CENTER"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+
+            <Label text="Array:"/>
+            <TextArea fx:id="txtArray" editable="false" prefHeight="100"/>
+
+            <HBox spacing="10">
+                <Label text="Number to search:"/>
+                <TextField fx:id="txtNumber"/>
+            </HBox>
+
+            <Button text="Search (Sequential)" onAction="#search"/>
+
+            <Button text="Generate New Array" onAction="#newArray"/>
+
+            <Label fx:id="lblResult"
+                   style="-fx-font-size: 14px; -fx-text-fill: blue;"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

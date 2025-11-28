@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.inventorylist.controller.ProductController">
+
+    <top>
+        <Label text="Product Sequential Search"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-padding: 15px;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding: 20px;">
+            <Label text="Inventory:"/>
+            <ListView fx:id="listInventory" prefHeight="200" prefWidth="300"/>
+
+            <Label text="Enter Product ID to search:"/>
+            <TextField fx:id="txtSearchId" promptText="Ej: P3" prefWidth="120"/>
+
+            <Button text="Search" onAction="#onSearch"/>
+
+            <Label fx:id="lblResult"
+                   text="Result will appear here"
+                   style="-fx-font-size: 14px; -fx-padding: 10px;"/>
+        </VBox>
+    </center>
+
+</BorderPane>

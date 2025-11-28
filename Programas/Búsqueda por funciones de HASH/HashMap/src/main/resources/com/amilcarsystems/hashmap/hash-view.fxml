@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.hashmap.controller.HashController">
+
+    <top>
+        <Label text="🔑 Hash Search - Students by ID"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-padding: 15px;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <VBox spacing="15" alignment="CENTER" style="-fx-padding: 20px;">
+
+            <Label text="Agregar nuevo estudiante"/>
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="txtId" promptText="Matrícula" prefWidth="120"/>
+                <TextField fx:id="txtName" promptText="Nombre" prefWidth="150"/>
+                <Button text="Agregar" onAction="#addStudent"/>
+            </HBox>
+
+            <Label text="Buscar estudiante"/>
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="txtSearch" promptText="Matrícula a buscar" prefWidth="150"/>
+                <Button text="Buscar" onAction="#searchStudent"/>
+            </HBox>
+
+            <Label fx:id="lblResult" text="Resultado aquí"
+                   style="-fx-font-size: 16px; -fx-padding: 10px;"/>
+
+            <Label text="Tabla Hash (almacenamiento interno):"/>
+            <ListView fx:id="listView" prefWidth="300" prefHeight="200"/>
+        </VBox>
+    </center>
+
+</BorderPane>

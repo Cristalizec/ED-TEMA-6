@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.studentsearch.controller.NameSearchController">
+
+    <top>
+        <Label text="Sequential Name Search"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-padding: 15px;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <VBox spacing="15" alignment="CENTER"
+              style="-fx-padding: 20px;">
+
+            <Label text="Enter names separated by commas:"/>
+            <TextField fx:id="txtNames"
+                       promptText="Ej: Ana, Luis, Carlos, Maria, Sofía"
+                       prefWidth="350"/>
+
+            <Label text="Enter the name to search:"/>
+            <TextField fx:id="txtTarget"
+                       promptText="Nombre a buscar"
+                       prefWidth="250"/>
+
+            <Button text="Search Name"
+                    onAction="#onSearch"
+                    style="-fx-font-size: 14px;"/>
+
+            <Label fx:id="lblResult"
+                   text="Result will appear here"
+                   style="-fx-font-size: 16px; -fx-text-fill: #333;"/>
+        </VBox>
+    </center>
+
+</BorderPane>
